@@ -1,0 +1,11 @@
+body {font-family:"Segoe UI",sans-serif;margin:0;padding:0;background:#f9f9f9;transition: background 0.3s;overflow-x:hidden;}
+header {background:#ff4d4d;color:#fff;padding:1rem;text-align:center;font-size:1.8rem;font-weight:bold;text-shadow:1px 1px #000;}
+main {max-width:650px;margin:2rem auto;padding:2rem;background:#fff;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.2);text-align:center;position:relative;}
+h2 {margin-bottom:1rem;font-size:1.2rem;color:#444;}
+input[type="text"]{width:80%;padding:0.75rem;font-size:1rem;border:2px solid #ccc;border-radius:8px;margin-bottom:1rem;}
+button{padding:0.75rem 1.5rem;font-size:1rem;background:#ff4d4d;color:#fff;border:none;border-radius:8px;cursor:pointer;margin:0.25rem;}
+button:hover{background:#cc0000;transform: scale(1.1);}
+#result{margin-top:1.5rem;font-size:1.2rem;font-weight:bold;color:#222;background:#f1f1f1;padding:1rem;border-radius:12px;min-height:2rem;position:relative;}
+footer {text-align:center;padding:1rem;color:#666;}
+.confetti {position:absolute;font-size:1.5rem;user-select:none;pointer-events:none;animation:confetti-fall 1s forwards;}
+@keyframes confetti-fall {0% {transform: translateY(0) rotate(0deg); opacity:1;}100% {transform: translateY(200px) rotate(360deg); opacity:0;}}
